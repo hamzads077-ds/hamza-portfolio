@@ -25,7 +25,6 @@ Welcome to the repository for my personal developer & data science portfolio web
 4. **Git & GitHub Workflows:** Hands-on experience with version control, repository maintenance, and automated deployments.
 5. **Vehicle Rental Management System:** A university DBMS project implemented with MS Access and MySQL.
 6. **World Cup Database:** Bash data import and SQL analysis using PostgreSQL.
-7. **Salon Appointment Scheduler:** A Bash and PostgreSQL command-line app for booking salon appointments.
 
 ## 📬 Connect & Contact
 
