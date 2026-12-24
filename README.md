@@ -19,12 +19,12 @@ Welcome to the repository for my personal developer & data science portfolio web
 
 ## 📂 Featured Projects Included
 
-1. **SQL Student Data Analysis:** Relational data analysis and exploratory queries on student records.
+1. **Vehicle Rental Management System:** A university DBMS project implemented with MS Access and MySQL.
 2. **Python Practice Projects:** Algorithmic problem-solving and structured programming scripts.
 3. **Mario Database:** Schema design and SQL query exploration inspired by gaming datasets.
 4. **Git & GitHub Workflows:** Hands-on experience with version control, repository maintenance, and automated deployments.
-5. **Vehicle Rental Management System:** A university DBMS project implemented with MS Access and MySQL.
-6. **World Cup Database:** Bash data import and SQL analysis using PostgreSQL.
+5. **World Cup Database:** Bash data import and SQL analysis using PostgreSQL.
+6. **SQL Student Data Analysis:** Relational data analysis and exploratory queries on student records.
 
 ## 📬 Connect & Contact
 
